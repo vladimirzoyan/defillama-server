@@ -1901,8 +1901,8 @@ const data6: Protocol[] = [
     name: "Unblock Equity",
     address: null,
     symbol: "-",
-    url: " ", // pending to add url https://app.unblockequity.com/earn
-    description: "Tokenized junior-lien home-equity loans. USDC lending on Base via 24 segmented MetaMorpho V2 vaults (verification × recovery × breathing-room escrow)",
+    url: "https://app.unblockequity.com/strategy",
+    description: "Tokenized junior-lien home-equity lending on Base. Homeowners post eqBLOCK collateral and borrow USDC from Morpho Blue vaults via signed SEA agreements. Bootstrap-phase rewards subsidize a transition to a locked 8% APY equilibrium via Morpho's AdaptiveCurveIRM drift mechanism.",
     chain: "Base",
     logo: `${baseIconsUrl}/unblock-equity.jpg`,
     audits: "2",
@@ -1912,6 +1912,7 @@ const data6: Protocol[] = [
     chains: ["Base"],
     module: "unblock-equity/index.js",
     twitter: "UnblockEquity",
+    github: ["Unblock-Equity"],
     audit_links: ["https://www.unblockequity.com/risk-analysis-whitepaper.pdf"],
     listedAt: 1778006088,
   },
